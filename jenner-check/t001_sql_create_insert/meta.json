@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sql_create_insert",
+  "source_file": "SQL Basics 1",
+  "source_blob_sha": "842bbfd01eb26843c750760eeed8b756bc08a63c",
+  "source_commit": "6ca44855ef29c884d894dd576176981a292d4a2e",
+  "notes": "PROC SQL CREATE TABLE + multi-row INSERT ... VALUES (Method 1 block), plus the rename-as-alias select and the WHERE/ORDER BY select that follow it in the same file. No data changes; runs as-is against the table it creates."
+}

@@ -1,0 +1,65 @@
+Student Name  Gender  Age in years  Height in inches  Weight in pounds
+------------  ------  ------------  ----------------  ----------------
+Diana         F                 11                53              62.5
+Ivan          M                 11              55.8                72
+Rosa          F                 11              52.5                58
+Carlos        M                 12              58.5                88
+Hannah        F                 12                57                78
+Marco         M                 12              59.3                85
+Priya         F                 12              55.5                75
+Amir          M                 13              61.2                95
+Fiona         F                 13              60.5                92
+Nadia         F                 13              61.8                93
+Quinn         M                 13                63               100
+Bethany       F                 14              63.8               105
+George        M                 14              65.5               115
+Lily          F                 14                62              97.5
+Samuel        M                 14                66               120
+Ethan         M                 15                68               130
+Julia         F                 15                64               108
+Oscar         M                 15              67.2               128
+Kevin         M                 16              70.5               145
+Student Name  Gender  Age in years  Height in inches  Weight in pounds
+------------  ------  ------------  ----------------  ----------------
+Kevin         M                 16              70.5               145
+Student Name  Gender  Age in years  Height in inches  Weight in pounds
+------------  ------  ------------  ----------------  ----------------
+Bethany       F                 14              63.8               105
+Ethan         M                 15                68               130
+George        M                 14              65.5               115
+Julia         F                 15                64               108
+Lily          F                 14                62              97.5
+Oscar         M                 15              67.2               128
+Samuel        M                 14                66               120
+Student Name  Gender  Age in years  Height in inches  Weight in pounds
+------------  ------  ------------  ----------------  ----------------
+Amir          M                 13              61.2                95
+Carlos        M                 12              58.5                88
+Diana         F                 11                53              62.5
+Fiona         F                 13              60.5                92
+Hannah        F                 12                57                78
+Ivan          M                 11              55.8                72
+Marco         M                 12              59.3                85
+Nadia         F                 13              61.8                93
+Priya         F                 12              55.5                75
+Quinn         M                 13                63               100
+Rosa          F                 11              52.5                58
+Student Name  Gender  Age in years  Height in inches  Weight in pounds
+------------  ------  ------------  ----------------  ----------------
+Bethany       F                 14              63.8               105
+Carlos        M                 12              58.5                88
+Diana         F                 11                53              62.5
+Ethan         M                 15                68               130
+Fiona         F                 13              60.5                92
+Hannah        F                 12                57                78
+Ivan          M                 11              55.8                72
+Julia         F                 15                64               108
+Marco         M                 12              59.3                85
+Nadia         F                 13              61.8                93
+Oscar         M                 15              67.2               128
+Priya         F                 12              55.5                75
+Rosa          F                 11              52.5                58
+Samuel        M                 14                66               120
+Student Name  Gender  Age in years  Height in inches  Weight in pounds
+------------  ------  ------------  ----------------  ----------------
+Amir          M                 13              61.2                95

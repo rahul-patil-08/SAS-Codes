@@ -1,0 +1,19 @@
+
+  Obs  Origin    Type  Total_Typecount  Total_Model_Count  Origin_count
+-----  ------  ------  ---------------  -----------------  ------------
+    1  Asia    Hybrid                3                  3             3
+    2  Asia    SUV                  25                 25            25
+    3  Asia    Sedan               107                107           107
+    4  Asia    Sports               21                 21            21
+    5  Asia    Truck                12                 12            12
+    6  Asia    Wagon                11                 11            11
+    7  Europe  SUV                  15                 15            15
+    8  Europe  Sedan                71                 71            71
+    9  Europe  Sports               14                 14            14
+   10  Europe  Wagon                 6                  6             6
+   11  USA     SUV                  20                 20            20
+   12  USA     Sedan                84                 84            84
+   13  USA     Sports               14                 14            14
+   14  USA     Truck                12                 12            12
+   15  USA     Wagon                13                 13            13
+

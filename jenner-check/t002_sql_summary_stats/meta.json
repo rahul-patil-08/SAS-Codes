@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sql_summary_stats",
+  "source_file": "SQL Basics 1",
+  "source_blob_sha": "842bbfd01eb26843c750760eeed8b756bc08a63c",
+  "source_commit": "6ca44855ef29c884d894dd576176981a292d4a2e",
+  "notes": "PROC SQL summary-stats block (Count()/GROUP BY/ORDER BY against sashelp.cars, the built-in reference table the script already targets). Added a trailing PROC PRINT so the listing is observable; the SQL logic itself is untouched."
+}

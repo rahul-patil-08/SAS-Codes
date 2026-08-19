@@ -1,0 +1,12 @@
+name   age  sex   Gender
+-----  ---  ----  ------
+Rahul   25  Male  Male
+Shiva   25  Male  Male
+Abhi    26  Male  Male
+Nani    24  Male  Male
+name   age  sex
+-----  ---  ----
+Abhi    26  Male
+Nani    24  Male
+Rahul   25  Male
+Shiva   25  Male
