@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sql_where_like",
+  "source_file": "Advance SAS Day 1.sas",
+  "source_blob_sha": "48b19a51ed58e8d752f33276ba0c3975668e862a",
+  "source_commit": "6ca44855ef29c884d894dd576176981a292d4a2e",
+  "notes": "Six PROC SQL SELECT blocks from the file's WHERE/sorting section: ORDER BY, WHERE >=, WHERE IN, WHERE BETWEEN, WHERE ... CONTAINS, and WHERE ... LIKE, all against sashelp.class. Dropped one malformed WHERE clause from the source file (age=14 and 18, an invalid boolean expression) and two LIKE variants that were redundant with the one kept."
+}

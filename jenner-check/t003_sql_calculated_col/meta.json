@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sql_calculated_col",
+  "source_file": "Advance SAS Day 1.sas",
+  "source_blob_sha": "48b19a51ed58e8d752f33276ba0c3975668e862a",
+  "source_commit": "6ca44855ef29c884d894dd576176981a292d4a2e",
+  "notes": "Two PROC SQL blocks from the file: a CALCULATED-column CREATE TABLE (Weightlb, then new_weight built from CALCULATED Weightlb+1) and a DISTINCT dedup CREATE TABLE, both against sashelp.class. Added PROC PRINT after each so the listings are observable."
+}
